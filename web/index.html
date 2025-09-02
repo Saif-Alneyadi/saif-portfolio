@@ -1,0 +1,99 @@
+<html>
+<head>
+	<title>Portfolio - Saif Nasser</title>
+	<link rel="stylesheet" href="css/main.css">
+	<link rel="stylesheet" href="css/index.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+	<nav>
+		<ul>
+			<li><a href="index.html" class="active"><i class="fas fa-laptop-code"></i></a></li>
+			<li><a href="about.html">About</a></li>
+			<li><a href="career.html">Career</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul>
+	</nav>
+
+	<main>
+		<section class="hero">
+			<h1>
+				<h1>Hi, I'm <span>Saif Nasser</span></h1>
+			</h1>
+			<p>A passionate Information Technology major at La Trobe College. I specialize in creating innovative solutions and developing modern web applications.</p>
+			<div class="hero-buttons">
+				<a href="career.html" class="btn">View My Work</a>
+				<a href="contact.html" class="btn secondary">Contact Me</a>
+			</div>
+		</section>
+
+		<section class="about-snapshot">
+			<h2>About Me</h2>
+			<p>
+				Originally from Dubai, I have a strong connection to the city and its vibrant tech community.
+			</p>
+		</section>
+
+		<section class="projects">
+			<h2>Featured Projects</h2>
+			<div class="project-list">
+				<div class="project-card">
+					<h3>Database and SQL Queries</h3>
+					<p>Demonstrate my knowledge and understanding of relational databases and query design.</p>
+				</div>
+				<div class="project-card">
+					<h3>Threat Assessment and Network Simulation</h3>
+					<p>Understanding the importance of threat and risk assessment, and after risk assessment is completed, implement appropriate risk treatment.</p>
+				</div>
+				<div class="project-card">
+					<h3>Web Portfolio</h3>
+					<p>Demonstrate my knowledge and understanding of web design and development. </p>
+				</div>
+			</div>
+		</section>
+
+		<section class="skills">
+		  <h2>Skills</h2>
+			<ul>
+				<li>Software Development</li>
+				<li>Networking & Systems</li>
+				<li>Database Managemen</li>
+				<li>Cybersecurity Fundamentals</li>
+			</ul>
+		</section>
+
+		<section class="contact-cta">
+			<h2>Interested in working together?</h2>
+			<a href="contact.html" class="btn">Get in Touch</a>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; 2025 Saif Nasser</p>
+		<div class="social-icons">
+			<a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+			<a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+			<a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+			<a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+		</div>
+	</footer>
+  
+	<script>
+	  window.addEventListener('DOMContentLoaded', () => {
+		const hour = new Date().getHours();
+		let greeting = 'Hello';
+
+		if (hour < 12) {
+		  greeting = 'Good morning';
+		} else if (hour < 18) {
+		  greeting = 'Good afternoon';
+		} else {
+		  greeting = 'Good evening';
+		}
+
+		alert(`${greeting}, welcome to my portfolio!`);
+	  });
+	</script>
+
+</body>
+</html>
